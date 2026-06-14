@@ -18,7 +18,7 @@ include __DIR__ . '/views/layouts/header.php';
 <div class="hero">
     <div class="hero-content">
         <div class="eyebrow">SmartPhone Hub</div>
-        <h1>Tìm chiếc điện thoại hoàn hảo cho bạn</h1>
+        <h1>Tìm chiếc điện thoại hoàn hảo cho bạn theo ý muốn</h1>
         <p>So sánh thông số, nhận tư vấn theo ngân sách và nhu cầu, mua sắm dễ dàng với giá tốt nhất.</p>
         <div style="display:flex;gap:12px;flex-wrap:wrap;">
             <a href="<?= BASE_URL ?>views/products/list.php" class="btn" style="background:white;color:var(--color-primary);">Khám phá sản phẩm</a>
